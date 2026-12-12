@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+.cache
+data/
+public/covers/
+public/data/
+.env*
+*.tsbuildinfo
+next-env.d.ts

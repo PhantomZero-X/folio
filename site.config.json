@@ -1,0 +1,8 @@
+{
+  "name": "Folio",
+  "tagline": "Great books, free to read",
+  "description": "A free online library of public domain classics. Read hundreds of the world's most-loved books in a fast, distraction-free reader. No sign-up, no ads.",
+  "repoUrl": "https://github.com/PhantomZero-X/folio",
+  "bookCount": 400,
+  "perPage": 24
+}
